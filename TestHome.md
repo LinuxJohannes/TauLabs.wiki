@@ -4,7 +4,9 @@
 
 This is a partial list of targets(flight controller) that run the Tau Labs software stack.
 
-Stable
+The Firmware supports a lot of different Vehicles, for example Airplane’s(FixedWing), Multirotor's and Helicopters.
+
+Stable targets
 
 **Name** | **Processor** | **Size** | **RC-Inputs** | **Outputs** | **Serial Ports**| **Sensor on board**| **external I2C/SPI**|**Comment**
 --- | --- | --- | --- | --- | --- | ---| ---| ---
